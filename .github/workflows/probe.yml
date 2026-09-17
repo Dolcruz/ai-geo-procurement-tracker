@@ -1,0 +1,30 @@
+name: Verify TED API schema
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Query official TED endpoint without credentials
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error
+          from datetime import datetime, timedelta, timezone
+          end = datetime.now(timezone.utc).date()
+          start = end-timedelta(days=7)
+          q=f'publication-date = ({start:%Y%m%d} <> {end:%Y%m%d}) AND (FT ~ "artificial intelligence" OR FT ~ "geospatial")'
+          body={'query':q,'fields':['publication-number','publication-date','notice-title','buyer-name','buyer-country','classification-cpv','notice-type','procedure-identifier'],'page':1,'limit':2,'scope':'ALL','checkQuerySyntax':True,'paginationMode':'ITERATION'}
+          req=urllib.request.Request('https://api.ted.europa.eu/v3/notices/search',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','User-Agent':'ResearchObservatory/1.0','Accept':'application/json'})
+          try:
+              with urllib.request.urlopen(req,timeout=45) as r: result=json.load(r)
+              print(json.dumps(result,ensure_ascii=True)[:20000])
+          except urllib.error.HTTPError as exc:
+              print('HTTP',exc.code,exc.read(12000).decode(errors='replace'))
+              raise SystemExit(1)
+          PY
