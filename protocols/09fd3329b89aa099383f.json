@@ -1,0 +1,46 @@
+{
+  "fields": [
+    "publication-number",
+    "publication-date",
+    "notice-title",
+    "buyer-name",
+    "buyer-country",
+    "classification-cpv",
+    "notice-type",
+    "procedure-identifier"
+  ],
+  "healthcheck": true,
+  "max_days_per_run": 21,
+  "max_pages_per_query": 100,
+  "measurement_version": "ted-multilingual-query-flow-v1",
+  "publication_start": "2026-09-03",
+  "replay_days": 14,
+  "schema_version": 1,
+  "study_end": "2027-09-17",
+  "topics": {
+    "ai": [
+      "artificial intelligence",
+      "künstliche Intelligenz",
+      "intelligence artificielle",
+      "inteligencia artificial",
+      "intelligenza artificiale",
+      "machine learning",
+      "large language model",
+      "generative AI"
+    ],
+    "geo": [
+      "geospatial",
+      "geographic information",
+      "Geoinformation",
+      "Fernerkundung",
+      "remote sensing",
+      "satellite imagery",
+      "photogrammetry",
+      "photogrammétrie",
+      "digital twin",
+      "digitaler Zwilling",
+      "jumeau numérique",
+      "teledetección"
+    ]
+  }
+}
