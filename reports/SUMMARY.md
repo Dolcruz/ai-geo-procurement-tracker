@@ -1,12 +1,12 @@
 # KI- und Geodaten-Bekanntmachungen auf TED
 
-Stand: 2026-09-17 · Status: **complete** · Messreihe `09fd3329b89aa099383f`
+Stand: 2026-09-18 · Status: **complete** · Messreihe `09fd3329b89aa099383f`
 
 - publication_days_requested: 14
 - complete_topic_day_queries: 28
 - topic_day_queries: 28
-- unique_notices_observed_in_window: 94
-- ai_query_candidates_observed: 45
+- unique_notices_observed_in_window: 93
+- ai_query_candidates_observed: 44
 - geo_query_candidates_observed: 52
 
 ## Einordnung
