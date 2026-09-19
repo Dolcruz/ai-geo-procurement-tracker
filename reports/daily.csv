@@ -1,3 +1,4 @@
 ai_query_candidates_observed,complete_topic_day_queries,day,geo_query_candidates_observed,observed_at,protocol_id,publication_days_requested,status,topic_day_queries,unique_notices_observed_in_window
 45,28,2026-09-17,52,2026-09-17T15:01:16.876120+00:00,09fd3329b89aa099383f,14,complete,28,94
 44,28,2026-09-18,52,2026-09-18T09:13:46.234019+00:00,09fd3329b89aa099383f,14,complete,28,93
+46,28,2026-09-19,48,2026-09-19T08:59:30.558804+00:00,09fd3329b89aa099383f,14,complete,28,91
