@@ -1,6 +1,6 @@
 {
-  "daily_selected_run_id": "35502383394-1",
-  "day": "2026-09-20",
+  "daily_selected_run_id": "35587573300-1",
+  "day": "2026-09-21",
   "limitations": "Quelle: TED / Amt für Veröffentlichungen der Europäischen Union, https://ted.europa.eu/. Gezählt werden eindeutige veröffentlichte Bekanntmachungen zu festen mehrsprachigen Volltextabfragen, nicht alle KI-/Geo-Aufträge, aktive Ausschreibungen oder tatsächlich ausgegebenes Geld. Treffer sind zunächst unbestätigte Themenkandidaten; Boilerplate kann Treffer auslösen. Berichtigungen, Planungen, Wettbewerbs- und Ergebnisbekanntmachungen bleiben getrennt. Ein Verfahren kann mehrere Veröffentlichungen haben. Verfahrenskennungen werden nur mit Käuferangabe gruppiert; fehlende Kennungen werden nicht erfunden. Publikationsdatum, Abrufdatum und erstmalige Beobachtung sind verschieden. Die ersten 14 Tage werden rückwirkend abgefragt und als Backfill gekennzeichnet. Der aktuelle Tag wird erst am Folgetag ausgewertet; 14 Tage Überlappung erfassen nachträgliche Indexänderungen. Werte verschiedener Währungen sowie geschätzte und vergebene Summen werden NICHT ungeprüft addiert. Diese erste Version erhebt keine belastbaren Auftragswertsummen. Unvollständig abgefragte Tage sind Datenlücken, keine Nullwerte.",
   "metrics": {
     "ai_query_candidates_observed": 46,
@@ -10,32 +10,14 @@
     "topic_day_queries": 28,
     "unique_notices_observed_in_window": 91
   },
-  "observed_at": "2026-09-20T09:28:11.524067+00:00",
+  "observed_at": "2026-09-21T10:13:26.822738+00:00",
   "protocol_id": "09fd3329b89aa099383f",
-  "run_id": "35502383394-1",
+  "run_id": "35587573300-1",
   "sources": [
     {
       "count": 1,
-      "latest_publication_day": "2026-09-18",
+      "latest_publication_day": "2026-09-21",
       "source": "ted_healthcheck",
-      "status": "complete"
-    },
-    {
-      "advertised_total": 0,
-      "count": 0,
-      "pages": 1,
-      "publication_day": "2026-09-06",
-      "query": "publication-date = 20260906 AND (FT ~ \"artificial intelligence\" OR FT ~ \"künstliche Intelligenz\" OR FT ~ \"intelligence artificielle\" OR FT ~ \"inteligencia artificial\" OR FT ~ \"intelligenza artificiale\" OR FT ~ \"machine learning\" OR FT ~ \"large language model\" OR FT ~ \"generative AI\")",
-      "source": "ai",
-      "status": "complete"
-    },
-    {
-      "advertised_total": 0,
-      "count": 0,
-      "pages": 1,
-      "publication_day": "2026-09-06",
-      "query": "publication-date = 20260906 AND (FT ~ \"geospatial\" OR FT ~ \"geographic information\" OR FT ~ \"Geoinformation\" OR FT ~ \"Fernerkundung\" OR FT ~ \"remote sensing\" OR FT ~ \"satellite imagery\" OR FT ~ \"photogrammetry\" OR FT ~ \"photogrammétrie\" OR FT ~ \"digital twin\" OR FT ~ \"digitaler Zwilling\" OR FT ~ \"jumeau numérique\" OR FT ~ \"teledetección\")",
-      "source": "geo",
       "status": "complete"
     },
     {
@@ -269,6 +251,24 @@
       "pages": 1,
       "publication_day": "2026-09-19",
       "query": "publication-date = 20260919 AND (FT ~ \"geospatial\" OR FT ~ \"geographic information\" OR FT ~ \"Geoinformation\" OR FT ~ \"Fernerkundung\" OR FT ~ \"remote sensing\" OR FT ~ \"satellite imagery\" OR FT ~ \"photogrammetry\" OR FT ~ \"photogrammétrie\" OR FT ~ \"digital twin\" OR FT ~ \"digitaler Zwilling\" OR FT ~ \"jumeau numérique\" OR FT ~ \"teledetección\")",
+      "source": "geo",
+      "status": "complete"
+    },
+    {
+      "advertised_total": 0,
+      "count": 0,
+      "pages": 1,
+      "publication_day": "2026-09-20",
+      "query": "publication-date = 20260920 AND (FT ~ \"artificial intelligence\" OR FT ~ \"künstliche Intelligenz\" OR FT ~ \"intelligence artificielle\" OR FT ~ \"inteligencia artificial\" OR FT ~ \"intelligenza artificiale\" OR FT ~ \"machine learning\" OR FT ~ \"large language model\" OR FT ~ \"generative AI\")",
+      "source": "ai",
+      "status": "complete"
+    },
+    {
+      "advertised_total": 0,
+      "count": 0,
+      "pages": 1,
+      "publication_day": "2026-09-20",
+      "query": "publication-date = 20260920 AND (FT ~ \"geospatial\" OR FT ~ \"geographic information\" OR FT ~ \"Geoinformation\" OR FT ~ \"Fernerkundung\" OR FT ~ \"remote sensing\" OR FT ~ \"satellite imagery\" OR FT ~ \"photogrammetry\" OR FT ~ \"photogrammétrie\" OR FT ~ \"digital twin\" OR FT ~ \"digitaler Zwilling\" OR FT ~ \"jumeau numérique\" OR FT ~ \"teledetección\")",
       "source": "geo",
       "status": "complete"
     }
