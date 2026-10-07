@@ -1,41 +1,23 @@
 {
-  "daily_selected_run_id": "37457002045-1",
-  "day": "2026-10-06",
+  "daily_selected_run_id": "37613566376-1",
+  "day": "2026-10-07",
   "limitations": "Quelle: TED / Amt für Veröffentlichungen der Europäischen Union, https://ted.europa.eu/. Gezählt werden eindeutige veröffentlichte Bekanntmachungen zu festen mehrsprachigen Volltextabfragen, nicht alle KI-/Geo-Aufträge, aktive Ausschreibungen oder tatsächlich ausgegebenes Geld. Treffer sind zunächst unbestätigte Themenkandidaten; Boilerplate kann Treffer auslösen. Berichtigungen, Planungen, Wettbewerbs- und Ergebnisbekanntmachungen bleiben getrennt. Ein Verfahren kann mehrere Veröffentlichungen haben. Verfahrenskennungen werden nur mit Käuferangabe gruppiert; fehlende Kennungen werden nicht erfunden. Publikationsdatum, Abrufdatum und erstmalige Beobachtung sind verschieden. Die ersten 14 Tage werden rückwirkend abgefragt und als Backfill gekennzeichnet. Der aktuelle Tag wird erst am Folgetag ausgewertet; 14 Tage Überlappung erfassen nachträgliche Indexänderungen. Werte verschiedener Währungen sowie geschätzte und vergebene Summen werden NICHT ungeprüft addiert. Diese erste Version erhebt keine belastbaren Auftragswertsummen. Unvollständig abgefragte Tage sind Datenlücken, keine Nullwerte.",
   "metrics": {
-    "ai_query_candidates_observed": 59,
+    "ai_query_candidates_observed": 58,
     "complete_topic_day_queries": 28,
-    "geo_query_candidates_observed": 48,
+    "geo_query_candidates_observed": 46,
     "publication_days_requested": 14,
     "topic_day_queries": 28,
-    "unique_notices_observed_in_window": 106
+    "unique_notices_observed_in_window": 103
   },
-  "observed_at": "2026-10-06T11:31:53.424090+00:00",
+  "observed_at": "2026-10-07T11:22:00.735837+00:00",
   "protocol_id": "09fd3329b89aa099383f",
-  "run_id": "37457002045-1",
+  "run_id": "37613566376-1",
   "sources": [
     {
       "count": 1,
-      "latest_publication_day": "2026-10-06",
+      "latest_publication_day": "2026-10-07",
       "source": "ted_healthcheck",
-      "status": "complete"
-    },
-    {
-      "advertised_total": 5,
-      "count": 5,
-      "pages": 2,
-      "publication_day": "2026-09-22",
-      "query": "publication-date = 20260922 AND (FT ~ \"artificial intelligence\" OR FT ~ \"künstliche Intelligenz\" OR FT ~ \"intelligence artificielle\" OR FT ~ \"inteligencia artificial\" OR FT ~ \"intelligenza artificiale\" OR FT ~ \"machine learning\" OR FT ~ \"large language model\" OR FT ~ \"generative AI\")",
-      "source": "ai",
-      "status": "complete"
-    },
-    {
-      "advertised_total": 4,
-      "count": 4,
-      "pages": 2,
-      "publication_day": "2026-09-22",
-      "query": "publication-date = 20260922 AND (FT ~ \"geospatial\" OR FT ~ \"geographic information\" OR FT ~ \"Geoinformation\" OR FT ~ \"Fernerkundung\" OR FT ~ \"remote sensing\" OR FT ~ \"satellite imagery\" OR FT ~ \"photogrammetry\" OR FT ~ \"photogrammétrie\" OR FT ~ \"digital twin\" OR FT ~ \"digitaler Zwilling\" OR FT ~ \"jumeau numérique\" OR FT ~ \"teledetección\")",
-      "source": "geo",
       "status": "complete"
     },
     {
@@ -271,6 +253,24 @@
       "query": "publication-date = 20261005 AND (FT ~ \"geospatial\" OR FT ~ \"geographic information\" OR FT ~ \"Geoinformation\" OR FT ~ \"Fernerkundung\" OR FT ~ \"remote sensing\" OR FT ~ \"satellite imagery\" OR FT ~ \"photogrammetry\" OR FT ~ \"photogrammétrie\" OR FT ~ \"digital twin\" OR FT ~ \"digitaler Zwilling\" OR FT ~ \"jumeau numérique\" OR FT ~ \"teledetección\")",
       "source": "geo",
       "status": "complete"
+    },
+    {
+      "advertised_total": 4,
+      "count": 4,
+      "pages": 2,
+      "publication_day": "2026-10-06",
+      "query": "publication-date = 20261006 AND (FT ~ \"artificial intelligence\" OR FT ~ \"künstliche Intelligenz\" OR FT ~ \"intelligence artificielle\" OR FT ~ \"inteligencia artificial\" OR FT ~ \"intelligenza artificiale\" OR FT ~ \"machine learning\" OR FT ~ \"large language model\" OR FT ~ \"generative AI\")",
+      "source": "ai",
+      "status": "complete"
+    },
+    {
+      "advertised_total": 2,
+      "count": 2,
+      "pages": 2,
+      "publication_day": "2026-10-06",
+      "query": "publication-date = 20261006 AND (FT ~ \"geospatial\" OR FT ~ \"geographic information\" OR FT ~ \"Geoinformation\" OR FT ~ \"Fernerkundung\" OR FT ~ \"remote sensing\" OR FT ~ \"satellite imagery\" OR FT ~ \"photogrammetry\" OR FT ~ \"photogrammétrie\" OR FT ~ \"digital twin\" OR FT ~ \"digitaler Zwilling\" OR FT ~ \"jumeau numérique\" OR FT ~ \"teledetección\")",
+      "source": "geo",
+      "status": "complete"
     }
   ],
   "status": "complete",
@@ -278,9 +278,9 @@
   "weekly": {
     "changes": {
       "ai_query_candidates_observed": {
-        "absolute_change": 5.0,
-        "current": 59.0,
-        "previous": 54.0
+        "absolute_change": 3.0,
+        "current": 58.0,
+        "previous": 55.0
       },
       "complete_topic_day_queries": {
         "absolute_change": 0.0,
@@ -288,9 +288,9 @@
         "previous": 28.0
       },
       "geo_query_candidates_observed": {
-        "absolute_change": 9.0,
-        "current": 48.0,
-        "previous": 39.0
+        "absolute_change": 12.0,
+        "current": 46.0,
+        "previous": 34.0
       },
       "publication_days_requested": {
         "absolute_change": 0.0,
@@ -303,9 +303,9 @@
         "previous": 28.0
       },
       "unique_notices_observed_in_window": {
-        "absolute_change": 16.0,
-        "current": 106.0,
-        "previous": 90.0
+        "absolute_change": 15.0,
+        "current": 103.0,
+        "previous": 88.0
       }
     },
     "days": 7,
