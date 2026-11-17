@@ -1,13 +1,13 @@
 # KI- und Geodaten-Bekanntmachungen auf TED
 
-Stand: 2026-11-16 · Status: **complete** · Messreihe `09fd3329b89aa099383f`
+Stand: 2026-11-17 · Status: **complete** · Messreihe `09fd3329b89aa099383f`
 
 - publication_days_requested: 14
 - complete_topic_day_queries: 28
 - topic_day_queries: 28
-- unique_notices_observed_in_window: 106
+- unique_notices_observed_in_window: 103
 - ai_query_candidates_observed: 67
-- geo_query_candidates_observed: 41
+- geo_query_candidates_observed: 37
 
 ## Einordnung
 
@@ -15,11 +15,11 @@ Quelle: TED / Amt für Veröffentlichungen der Europäischen Union, https://ted.
 
 ## Wochenvergleich
 
-- ai_query_candidates_observed: 82.0 → 67.0
+- ai_query_candidates_observed: 81.0 → 67.0
 - complete_topic_day_queries: 28.0 → 28.0
-- geo_query_candidates_observed: 50.0 → 41.0
+- geo_query_candidates_observed: 44.0 → 37.0
 - publication_days_requested: 14.0 → 14.0
 - topic_day_queries: 28.0 → 28.0
-- unique_notices_observed_in_window: 131.0 → 106.0
+- unique_notices_observed_in_window: 124.0 → 103.0
 
 [Tageszeitreihe](daily.csv) · [Quellenstatus](source_coverage.csv) · [Maschinenlesbarer Bericht](latest.json)
