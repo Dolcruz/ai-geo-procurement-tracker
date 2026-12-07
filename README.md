@@ -1,45 +1,67 @@
-# KI- und Geodatenprojekte auf TED
+# AI and geodata procurement on TED
 
-Offizielle TED Search API, ohne Account und ohne kostenpflichtige API. Täglich **06:49 Europe/Berlin**, bis 17. September 2027.
+A daily tracker of European public procurement notices that mention artificial intelligence or geodata, built on the official TED Search API (no account, no paid API). It runs every day at **06:49 Europe/Berlin** until 17 September 2027.
 
-## Erhebung
+## Results so far
 
-Feste Volltextabfragen mit englischen, deutschen, französischen, spanischen und italienischen Begriffen bilden zwei Kanäle: KI und Geodaten. Die Liste steht in `config.json`. Dies ist ein dokumentierter Ausschnitt, keine vollständige Erhebung der europäischen Beschaffung.
+Snapshot of 6 December 2026, covering publication days from 3 September to 4 December 2026. Current numbers are always in the [`data` branch](https://github.com/Dolcruz/ai-geo-procurement-tracker/tree/data).
 
-Jeder Publikationstag wird getrennt bis zum Ende des Scroll-Ergebnisses abgefragt. Ein Kontrollabruf des Gesamtkatalogs schützt vor fälschlichen Nullreihen bei einer nicht funktionierenden Suche. `checkQuerySyntax` bleibt für Datensuchen **false**. Duplikate, Zeitüberschreitungen, Zähldifferenzen und vorzeitiges Ende bleiben sichtbare Fehler.
+| | Notices |
+| --- | --- |
+| Unique notices matched | 699 |
+| AI channel only | 392 |
+| Geodata channel only | 297 |
+| Both channels | 10 |
 
-Der erste Abruf umfasst 3.–16. September 2026 als historischen Backfill. Danach werden die letzten 14 abgeschlossenen Tage erneut geprüft. Frühere Lücken werden innerhalb des täglichen Anfragebudgets nachgeholt. Der laufende Tag wird nicht als vollständig behandelt. Eine erfolgreiche Syntaxprüfung ist kein erfolgreicher Datenabruf.
+Complete weeks (12 so far, 7 to 13 September through 23 to 29 November) had between 41 and 67 matched notices each, with no clear trend yet. By notice stage: 420 competition notices, 228 result notices, 29 planning notices and 22 other or unknown.
 
-## Auswertung
+Most frequent buyer countries: Germany (103), Spain (95) and France (60) in the AI channel; Germany (103), Romania (25) and the Netherlands (24) in the geodata channel.
 
-`publication_daily.csv` und `publication_weekly.csv` zeigen den Verlauf nach Publikationsdatum. Nur sieben vollständig abgefragte Tage ergeben eine vollständige Woche. `notices.csv` enthält Käufer, Länder, Titel, CPV-Klassen, Typen, Verfahrenskennungen und Links. Treffer sind unbestätigte Themenkandidaten: Allgemeine KI-Formulierungen können ebenfalls Treffer auslösen. Vor fachlichen Schlüssen sind Stichproben zu validieren.
+**A match is not a confirmed AI or geodata procurement.** A first precision check on a random sample in November 2026 found that about 35% of AI matches (95% interval 22% to 51%) and about 60% of geodata matches (45% to 74%) were procurements actually about the topic. The rest matched because the term appears somewhere else in the notice, for example in the buyer's name or in standard text. Details, method and limits are in [docs/VALIDATION-2026-11.md](docs/VALIDATION-2026-11.md).
 
-Identität ist die Publikationsnummer. Mehrere Veröffentlichungen können dasselbe Verfahren betreffen. Planung, Wettbewerb, Ergebnis und Änderungen werden getrennt. Soweit vorhanden werden Käufer und Verfahrenskennung kombiniert. Ausgeschriebene, vergebene und ausgegebene Beträge sind verschieden. Diese Version behauptet **keine Auftragswert- oder Ausgabensumme**; dafür ist eine gesonderte geprüfte eForms-Auswertung je Verfahren und Los nötig.
+## Collection
 
-## Automatisch auf GitHub
+Fixed full-text queries with English, German, French, Spanish and Italian terms form two channels: AI and geodata. The term list is in `config.json`. This is a documented slice, not a complete survey of European procurement.
 
-Kein Download und kein eingeschalteter PC nötig. Code auf `main`, automatisch committene Beobachtungen auf `data`. [Berichte](https://github.com/Dolcruz/ai-geo-procurement-tracker/tree/data/reports) · [Läufe](https://github.com/Dolcruz/ai-geo-procurement-tracker/actions/workflows/collect.yml).
+Each publication day is queried separately until the end of the scroll result. A control query against the whole catalogue protects against false zero series when the search is not working. `checkQuerySyntax` stays **false** for data queries. Duplicates, timeouts, count mismatches and premature ends remain visible errors.
 
-Die README auf `data` zeigt die letzte Auswertung. `reports/` enthält zusätzlich `SUMMARY.md`, `latest.json`, `daily.csv`, `source_coverage.csv` und ein eigenständiges HTML-Dashboard. Wochenvergleiche ohne vollständige passende Basisdaten bleiben leer. Für die Nachfrageentwicklung sind die Publikationszeitreihen maßgeblich, nicht die Anzahl der Treffer eines sich ändernden Abruffensters.
+The first run covers 3 to 16 September 2026 as a historical backfill. After that, the last 14 completed days are checked again on every run. Earlier gaps are filled within the daily request budget. The current day is not treated as complete. A successful syntax check is not a successful data retrieval.
 
-`observations/YYYY-MM-DD/*.json.gz` enthält unveränderliche Beobachtungen einschließlich originaler TED-Datenfelder. Wiederholungen überschreiben nichts. Konfiguration und Messcode bilden die `protocol_id`; Änderungen erzeugen getrennte Reihen. `protocols/` archiviert die Konfiguration. Tatsächlicher Abrufzeitpunkt, Publikationsdatum und first_seen bleiben getrennt.
+## Evaluation
 
-Fehler und Teilergebnisse werden zuerst gespeichert, danach bleibt ein unvollständiger Lauf sichtbar rot. Kein fehlender Wert wird als Null gezählt. Zeitpläne können auf GitHub verspätet starten; ein Softwaretest allein beweist keine vollständige Quellenabdeckung.
+`publication_daily.csv` and `publication_weekly.csv` show the series by publication date. Only seven completely queried days make a complete week. `notices.csv` contains buyers, countries, titles, CPV classes, notice types, procedure identifiers and links. Matches are unconfirmed topic candidates: generic AI wording can trigger a match as well. Samples have to be validated before drawing conclusions about the subject matter.
 
-## Bedienung und Entwicklung
+The identity of a record is the publication number. Several publications can belong to the same procedure. Planning, competition, result and change notices are kept apart. Where available, buyer and procedure identifier are combined. Advertised, awarded and spent amounts are different things. This version makes **no claim about contract values or spending totals**; that would need a separate, checked eForms evaluation per procedure and lot.
 
-Sofortabruf: **Actions → Daily observation → Run workflow**. Stoppen durch Deaktivieren des Workflows; die Daten bleiben erhalten. Konfiguration über `config.json`. Details in `SECURITY.md`.
+## How it runs
 
-Python 3.11+ Standardbibliothek, keine zusätzlichen Pakete. Tests: `python -m unittest discover -v`, einschließlich tatsächlichem Git-Speicher-/Wiederherstellungszyklus. GitHub Actions nutzt die für das Konto geltenden Kontingente; keine Dienste werden gekauft.
+Everything runs on GitHub Actions. Code lives on `main`, the automatically committed observations on `data`. [Reports](https://github.com/Dolcruz/ai-geo-procurement-tracker/tree/data/reports) · [Runs](https://github.com/Dolcruz/ai-geo-procurement-tracker/actions/workflows/collect.yml).
 
-## Primärquellen und Attribution
+The README on `data` shows the latest evaluation. `reports/` also contains `SUMMARY.md`, `latest.json`, `daily.csv`, `source_coverage.csv` and a self-contained HTML dashboard. Weekly comparisons without complete matching base data stay empty. For the development of demand, the publication series are what counts, not the number of matches in a moving retrieval window.
 
-Daten: **TED / Amt für Veröffentlichungen der Europäischen Union**, https://ted.europa.eu/.
+`observations/YYYY-MM-DD/*.json.gz` contains immutable observations including the original TED data fields. Repeated runs overwrite nothing. Configuration and measurement code together form the `protocol_id`; any change to them starts a separate series. `protocols/` archives the configuration. Actual retrieval time, publication date and first-seen date are kept apart.
 
-https://docs.ted.europa.eu/api/latest/search.html
+Errors and partial results are stored first; an incomplete run then stays visibly red. No missing value is counted as zero. Schedules can start late on GitHub, and a software test alone does not prove complete source coverage.
 
-https://docs.ted.europa.eu/ODS/latest/reuse/search-api.html
+### Why the generated reports are in German
 
-https://ted.europa.eu/en/help/search-browse
+The report text on the `data` branch is written by `tracker.py` and `common.py`. Both files are hashed into the `protocol_id`, so translating the strings in them would end the current series and start a new one. The code and its German report strings are therefore left as they are for now. This README, the validation report and the column names in all CSV files are in English.
 
-https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+## Operation and development
+
+Run it immediately: **Actions → Daily observation → Run workflow**. Stop it by disabling the workflow; the data stays. Configuration is in `config.json`. Details in `SECURITY.md`.
+
+Python 3.11+ standard library, no additional packages. Tests: `python -m unittest discover -v`, including a real Git store and restore cycle. GitHub Actions uses the allowance of the account; no services are purchased.
+
+## License and attribution
+
+Code: MIT, see [LICENSE](LICENSE).
+
+Data: **TED / Publications Office of the European Union**, https://ted.europa.eu/, © European Union. TED data may be reused provided the source is credited and changes are indicated ([legal notice](https://ted.europa.eu/en/legal-notice)). The files on the `data` branch are a filtered and restructured extract of TED notice metadata.
+
+## Primary sources
+
+- https://docs.ted.europa.eu/api/latest/search.html
+- https://docs.ted.europa.eu/ODS/latest/reuse/search-api.html
+- https://ted.europa.eu/en/help/search-browse
+- https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
