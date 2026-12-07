@@ -1,5 +1,5 @@
 {
-  "daily_selected_run_id": "47865230064-1",
+  "daily_selected_run_id": "47880445117-1",
   "day": "2026-12-07",
   "limitations": "Quelle: TED / Amt für Veröffentlichungen der Europäischen Union, https://ted.europa.eu/. Gezählt werden eindeutige veröffentlichte Bekanntmachungen zu festen mehrsprachigen Volltextabfragen, nicht alle KI-/Geo-Aufträge, aktive Ausschreibungen oder tatsächlich ausgegebenes Geld. Treffer sind zunächst unbestätigte Themenkandidaten; Boilerplate kann Treffer auslösen. Berichtigungen, Planungen, Wettbewerbs- und Ergebnisbekanntmachungen bleiben getrennt. Ein Verfahren kann mehrere Veröffentlichungen haben. Verfahrenskennungen werden nur mit Käuferangabe gruppiert; fehlende Kennungen werden nicht erfunden. Publikationsdatum, Abrufdatum und erstmalige Beobachtung sind verschieden. Die ersten 14 Tage werden rückwirkend abgefragt und als Backfill gekennzeichnet. Der aktuelle Tag wird erst am Folgetag ausgewertet; 14 Tage Überlappung erfassen nachträgliche Indexänderungen. Werte verschiedener Währungen sowie geschätzte und vergebene Summen werden NICHT ungeprüft addiert. Diese erste Version erhebt keine belastbaren Auftragswertsummen. Unvollständig abgefragte Tage sind Datenlücken, keine Nullwerte.",
   "metrics": {
@@ -10,9 +10,9 @@
     "topic_day_queries": 28,
     "unique_notices_observed_in_window": 115
   },
-  "observed_at": "2026-12-07T16:20:44.067546+00:00",
+  "observed_at": "2026-12-07T17:34:51.886279+00:00",
   "protocol_id": "09fd3329b89aa099383f",
-  "run_id": "47865230064-1",
+  "run_id": "47880445117-1",
   "sources": [
     {
       "count": 1,
